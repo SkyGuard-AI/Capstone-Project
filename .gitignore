@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Secrets & Local Notes
+.env
+.env.local
+server/.env
+server/.env.local
+client/.env
+client/.env.local
+projectDetails.txt
+
+# Build outputs
+client/dist/
+server/dist/
+dist/
+build/
+
+# Logs & runtime data
+*.log
+npm-debug.log*
+server/data/*.json
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

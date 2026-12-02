@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#065f46" />
+      <stop offset="55%" stop-color="#064e3b" />
+      <stop offset="100%" stop-color="#022c22" />
+    </radialGradient>
+    <radialGradient id="globe" cx="42%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="60%" stop-color="#0369a1" />
+      <stop offset="100%" stop-color="#0c4a6e" />
+    </radialGradient>
+    <linearGradient id="land" x1="250" y1="180" x2="540" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4ade80" />
+      <stop offset="100%" stop-color="#15803d" />
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="70%" stop-color="#34d399" stop-opacity="0" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.35" />
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="900" fill="url(#bg)" />
+  <circle cx="400" cy="370" r="290" fill="url(#halo)" />
+  <circle cx="400" cy="370" r="235" fill="url(#globe)" stroke="#6ee7b7" stroke-opacity="0.45" stroke-width="2" />
+
+  <!-- Stylized India Subcontinent + Eurasian Arc -->
+  <path d="M295 215C335 190 420 190 470 225C515 255 545 315 510 355C485 385 455 370 435 415C415 460 398 515 375 515C352 515 335 445 312 400C290 355 255 240 295 215Z" fill="url(#land)" stroke="#a7f3d0" stroke-width="2.5" />
+  <circle cx="405" cy="540" r="10" fill="#4ade80" stroke="#a7f3d0" stroke-width="1.5" />
+
+  <!-- Swirling Clouds -->
+  <path d="M190 310C250 280 330 295 380 325" stroke="#ffffff" stroke-opacity="0.35" stroke-width="12" stroke-linecap="round" />
+  <path d="M430 265C495 250 560 275 595 315" stroke="#ffffff" stroke-opacity="0.28" stroke-width="10" stroke-linecap="round" />
+
+  <!-- Spatial Consensus Mesh Arcs -->
+  <path d="M350 275 Q385 245 410 295" stroke="#fde047" stroke-width="2.5" stroke-dasharray="5 4" />
+  <path d="M350 275 Q325 325 375 355" stroke="#34d399" stroke-width="2.5" />
+  <path d="M410 295 Q425 340 375 355" stroke="#34d399" stroke-width="2.5" />
+  <path d="M375 355 Q360 415 380 465" stroke="#38bdf8" stroke-width="2.5" />
+
+  <!-- Glowing Station Pin-Points -->
+  <g fill="#6ee7b7" stroke="#064e3b" stroke-width="2">
+    <circle cx="350" cy="275" r="9" />
+    <circle cx="410" cy="295" r="8" />
+    <circle cx="375" cy="355" r="9" />
+    <circle cx="380" cy="465" r="8" />
+    <circle cx="445" cy="340" r="7" />
+  </g>
+  <!-- Highlighted Fault Node -->
+  <circle cx="350" cy="275" r="22" stroke="#f43f5e" stroke-width="2.5" stroke-opacity="0.7" />
+  <circle cx="350" cy="275" r="34" stroke="#f43f5e" stroke-width="1.5" stroke-opacity="0.4" />
+</svg>

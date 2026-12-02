@@ -1,0 +1,26 @@
+{
+  "name": "skyguard-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SkyGuard AI Backend & Pure-JS Meteorological Anomaly Detection Engine",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon",
+    "start": "node src/index.js",
+    "seed": "node src/seed/runSeed.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@supabase/supabase-js": "^2.49.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "node-cron": "^3.0.3",
+    "razorpay": "^2.9.6",
+    "simple-statistics": "^7.8.8"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

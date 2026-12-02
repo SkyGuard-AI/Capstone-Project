@@ -1,0 +1,7 @@
+{
+  "watch": ["server/src", "server/.env"],
+  "ext": "js,mjs,json,env",
+  "ignore": ["client/*", "server/tests/*", "node_modules/*", "**/node_modules/*"],
+  "delay": 250,
+  "exec": "node server/src/index.js"
+}
